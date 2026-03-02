@@ -1,0 +1,16 @@
+# dependencies / build
+node_modules
+dist
+coverage
+
+# env (SECRETS)
+.env
+.env.*
+!.env.example
+!.env.test.example
+
+# OS / editor
+.DS_Store
+__MACOSX
+.vscode
+.idea

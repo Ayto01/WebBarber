@@ -1,0 +1,12 @@
+.env*
+.git
+.gitignore
+.vscode
+.DS_Store
+__MACOSX
+
+coverage
+dist
+node_modules
+docker-compose*.yml
+jest-e2e.config.ts
